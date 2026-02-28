@@ -1,0 +1,94 @@
+.card-container {
+    background: #f7f7fc;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: inset 0 2px 5px rgba(255, 255, 255, 1), 0 8px 24px rgba(123, 94, 234, 0.08);
+    /* subtle soft glow */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: 100%;
+    border: 1px solid #edeaf7;
+}
+
+.card-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1a1a24;
+    margin: 0;
+}
+
+.card-title-icon {
+    color: #6b46c1;
+}
+
+.card-subtitle {
+    color: #6b7280;
+    font-size: 0.875rem;
+    margin: 0;
+}
+
+.drop-zone {
+    flex-grow: 1;
+    border: 2px dashed #c4b5fd;
+    border-radius: 12px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-height: 250px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02);
+}
+
+.drop-zone:hover,
+.drop-zone.drag-active {
+    border-color: #7b5eea;
+    background-color: #fcfbfe;
+}
+
+.upload-icons-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.main-icon {
+    color: #5a3bc4;
+}
+
+.side-icon {
+    color: #9f7aea;
+}
+
+.drop-zone-text {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1a1a24;
+    margin: 0 0 8px 0;
+}
+
+.drop-zone-subtext {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.hidden-file-input {
+    display: none;
+}

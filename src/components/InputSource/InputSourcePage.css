@@ -1,0 +1,64 @@
+.input-source-page {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    min-height: 100vh;
+    /* Adjusting background to fit perfectly into the provided UI design */
+    background-color: transparent;
+    font-family: inherit;
+}
+
+.page-header {
+    margin-bottom: 40px;
+}
+
+.page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a1a24;
+    margin: 0 0 12px 0;
+}
+
+.page-subtitle {
+    font-size: 1rem;
+    color: #6b7280;
+    margin: 0;
+}
+
+.split-layout {
+    display: grid;
+    grid-template-columns: 1fr 60px 1fr;
+    align-items: stretch;
+    min-height: 400px;
+}
+
+.divider-col {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.divider-line {
+    position: absolute;
+    top: 10%;
+    bottom: 10%;
+    width: 1px;
+    background-color: #e2e8f0;
+}
+
+.divider-text {
+    background-color: #fafafa;
+    padding: 10px 0;
+    color: #9ca3af;
+    font-size: 0.875rem;
+    font-weight: 500;
+    z-index: 1;
+}
+
+/* Optional wrapper for individual cards to ensure they fill the space nicely */
+.card-wrapper {
+    display: flex;
+    flex-direction: column;
+}
